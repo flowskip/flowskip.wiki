@@ -6,7 +6,7 @@ Note that to be more formal this Github repo is around the Web-app Frontend Impl
 
 ## Links!
 
-[https://www.figma.com/file/ZOePn8EzsKnKo1pkvoywJQ/FlowSkip?node-id=0%3A1](Figma project)
+[Figma project](https://www.figma.com/file/ZOePn8EzsKnKo1pkvoywJQ/FlowSkip?node-id=0%3A1)
 
 [Telegram Group (Ask for discord server there! :D)](https://t.me/joinchat/20h7Me0efjE5MGVh)
 
